@@ -1,0 +1,14 @@
+{
+  "name": "ajs-2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@benovo71/ajs": "^1.0.0"
+  }
+}
